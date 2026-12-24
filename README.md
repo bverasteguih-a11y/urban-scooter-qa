@@ -32,6 +32,19 @@ Final project of the TripleTen QA Engineer bootcamp. I tested **Urban Scooter**,
 - [Test documentation (Google Sheets)](https://docs.google.com/spreadsheets/d/1IRKk6lvXyZd0HU8uH3GxP7K0p4FIj9OukfbrJowURYk/edit) — theory answers, web checklist, data-validation table, mobile test cases and API checklist.
 - [Screenshots folder (Google Drive)](https://drive.google.com/drive/folders/1btV_a-FaC30Tab3t0cT0y2qfHFVjDUUs) — one screenshot per web and mobile check, named after the check.
 
+## Screenshots
+
+| Bug | Screenshot |
+|-----|-----------|
+| **TQS10-42** — order status 4 shows the raw placeholder `{{data}}` instead of the rental end date | <img src="screenshots/web-status4-data-placeholder.jpg" width="360"> |
+| **TQS10-41 / TQS10-46** — long courier name is cut with "..." and status 2 has no "Cancel order" button | <img src="screenshots/web-status2-name-cut-no-cancel.jpg" width="360"> |
+| **TQS10-47** — the "Who is the scooter for" form lets you continue with an empty Address field | <img src="screenshots/web-form-empty-address.jpg" width="420"> |
+| **TQS10-40** — Android "No Internet access" window: button text is "OK" instead of "ok" from the design | <img src="screenshots/mobile-no-internet-ok-button.png" width="220"> |
+
+Mind map of the order flow used to plan the web checks: [screenshots/mind-map-order-form.svg](screenshots/mind-map-order-form.svg)
+
+The full set of screenshots (one per check) is in the [Google Drive evidence folder](https://drive.google.com/drive/folders/1btV_a-FaC30Tab3t0cT0y2qfHFVjDUUs).
+
 ## All bug reports
 
 Titles are kept in the original Spanish, as they were filed in Jira.
